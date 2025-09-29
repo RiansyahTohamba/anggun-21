@@ -1,6 +1,7 @@
 <?php
 // Include the original classes (assuming they are in ahp_classes.php)
-require_once 'ahp_classes.php';
+require_once __DIR__ . '/ahp_classes.php';
+
 // Sample data functions
 function get_rel_kriteria() {
     // Criteria comparison matrix for child nutrition evaluation
